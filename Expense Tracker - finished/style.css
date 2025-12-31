@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+.container{
+     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+     width:600px;
+     min-height:80vh;
+     background-color:white;
+     margin: 10px auto 0;
+     border: 1px solid transparent;
+     position:relative;
+}
+.container h1{
+    position:relative;
+    font-weight:700;
+    left:30%;
+    top:30px;
+}
+.container h3{
+    position: absolute;
+    margin: 50px;
+}
+.board{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    position:relative;
+    width:90%;
+    height:150px;
+    margin:80px auto 0;
+    display:flex;
+}
+.board div:first-child{
+    border-right: 1px solid #C5C6D0;
+    width:50%;
+    height:100%;
+    position:relative;
+}
+.board div:first-child p:first-child{
+    font-weight:600;
+    color:black;
+    position:relative;
+    top:20px;
+    left:40%;
+}
+.board div:first-child p:last-child{
+   position:relative;
+   top:50px; 
+   left:40%;
+   color:green;
+}
+.board div:last-child{
+    width:50%;
+    height:100%;
+    background-color: white;
+    
+}
+.board div:last-child p:first-child{
+    font-weight:600;
+    color:black;
+    position:relative;
+    top:20px;
+    left:40%;
+}
+.board div:last-child p:last-child{
+   position:relative;
+   top:50px; 
+   left:40%;
+   color:red;
+}
+.history{
+    width:100%;
+}
+.history p {
+    font-weight:700;
+    font-size:20px;
+    margin:20px 
+}
+hr{
+    margin-bottom:10px;
+}
+.records{
+    height:40px;
+    border-right:4px solid green;
+    width:96%;
+    margin:10px;
+    list-style-type:none;
+    display:flex;
+    align-items: center;
+    padding-left:30px;
+     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.transaction{
+    position:relative;
+    top:-35px;
+    left:-25px;
+
+}
+.transaction h3{
+    width:90%;
+    position:relative;
+    padding:10px 0;
+    border-bottom:1px solid gray;
+}
+.input_section{
+    position:relative;
+     margin: -40px 50px;
+}
+.input_section input{
+    position:relative;
+    width:100%;
+    height:40px;
+    margin-bottom:10px;
+    border:0;
+    border-bottom:2px solid yellow;
+
+
+}
+.transaction button{
+    position:relative;
+    padding:20px;
+    font-weight:600;
+    background-color:lightskyblue;
+    border:0;
+    border-radius:15px;
+    margin:15px auto 20px;
+    display:flex;
+    justify-content: center;
+    cursor:pointer;
+}
+#salary{
+    position:relative;
+    left:220px;
+    top:50px;
+    font-weight: 600;
+}
+.rightAlign{
+    display:flex;
+    justify-content: space-around;
+}
+.close{
+    position:relative;
+    right:-220px;
+    cursor:pointer;
+}

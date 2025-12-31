@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Slider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="wrapper">
+        <label for="red">Red</label>
+        <input type="range" min="0" name="red"max="255" id="red"><br>
+        <label for="green">Green</label>
+        <input type="range" min="0" max="255" id="green"><br>
+        <label for="blue">Blue</label>
+        <input type="range" min="0" max="255" id="blue"><br>
+
+        <button id="btn">rgb()</button>
+    </div>
+
+    <script>
+        let btn = document.querySelector("button");
+        let red = document.querySelector("#red");
+        let green = document.querySelector("#green");
+        let blue = document.querySelector("#blue");
+
+        function copyColorVal (){
+            let redVal = red.value;
+            let greenVal = green.value;
+            let blueVal = blue.value;
+
+            btn.innerText = `rgb(${redVal},${greenVal},${blueVal})`;
+        }
+        red.addEventListener("input",copyColorVal);
+        green.addEventListener("input",copyColorVal);
+        blue.addEventListener("input",copyColorVal);
+
+        btn.addEventListener("click", () =>{
+    
+            document.body.style.backgroundColor = btn.innerText;
+        });
+    </script>
+</body>
+</html>

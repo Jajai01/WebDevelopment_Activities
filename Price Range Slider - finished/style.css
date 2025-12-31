@@ -1,0 +1,100 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:"Poppins", sans-serif;
+    box-sizing:border-box;
+}
+
+.container{
+     background-color:white;
+     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+     width:40%;
+     height:400px;
+     margin:100px auto 0;
+     border-radius:25px;
+     border:1px solid transparent;
+}
+.container h1{
+    margin: 40px 34% 30px;
+}
+.container h3{
+    margin-left:40px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight:600;
+    margin-bottom:20px;
+}
+.container input{
+    width:100px;
+    height:40px;
+    border: 2px solid gray;
+    margin-left:40px;
+    font-size:20px;
+    border-radius:5px;
+    display:inline-block;
+}
+.container:first-child input{
+    margin-right:40px;
+}
+
+ 
+.container label{
+    position:relative;
+    left:40px;
+    margin-right:10px;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+body{
+    background-color:#17A2B8;
+}
+#slider{
+    height:8px;
+    background-color:#ddd;
+    border-radius:5px;
+    margin-top:50px;
+    width:90%;
+    margin-left:5%;
+    position:relative;
+}
+#progress{
+    position:absolute;
+    height:8px;
+    left:25%;
+    right:25%;
+    background-color:#17A2B8;
+    border-radius:5px;
+}
+.range-input{
+    position:relative; 
+}
+.range-input input{
+    position:absolute;
+    top:-8px;
+    left:-8px;
+    height:8px;
+    width:90%;
+    background:none;
+     -webkit-appearance: none;
+     pointer-events: none;
+     border:0;
+}
+input[type="range"]::-webkit-slider-thumb{
+    height:17px;
+    width:17px;
+    background:#17A2B8;
+    border-radius:50%;
+     -webkit-appearance: none;
+     pointer-events: auto;
+}
+input[type="range"]::-moz-range-thumb{
+    height:17px;
+    width:17px;
+    background:#17A2B8;
+    border-radius:50%;
+     -moz-appearance: none;
+     pointer-events: auto;
+     
+}

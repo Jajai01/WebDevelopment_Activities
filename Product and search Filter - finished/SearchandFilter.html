@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Search and Filter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="search-area">
+        <input type="search" id="searchInput"placeholder="Search product name here">
+        <button id="searchBtn">Search</button>
+    </div>
+    <div id="buttons">
+        <button class="search-buttons" onclick="filterProduct('All')">All</button>
+        <button class="search-buttons" onclick="filterProduct('Topwear')">Topwear</button>
+        <button class="search-buttons" onclick="filterProduct('Bottomwear')">Bottomwear</button>
+        <button class="search-buttons" onclick="filterProduct('Jacket')">Jacket</button>
+        <button class="search-buttons" onclick="filterProduct('Watch')">Watch</button>
+    </div>
+
+    <div id="product_section">
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

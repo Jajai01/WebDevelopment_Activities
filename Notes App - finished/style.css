@@ -1,0 +1,45 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+.container{
+    width:100%;
+    min-height: 100vh;
+    background-color:#191970;
+    padding-top:4%;
+    padding-left:10%;
+    color:white;
+}
+.container button{
+    padding:10px 40px;
+    background-color:white;
+    color:black;
+    border:0;
+    outline:0;
+    border-radius:30px;
+    cursor:pointer;
+    margin:40px 0 20px;
+}
+.input-box{
+    position:relative;
+    background-color:white;
+    width:100%;
+    max-width:500px;
+    min-height:150px;
+    border-radius:5px;
+    padding:20px;
+    outline:none;
+     color:black;
+     margin-bottom:20px;
+      direction: ltr; 
+    text-align: left;
+}
+.delete{
+    position:absolute;
+    bottom:20px;
+    right:20px;
+    cursor:pointer;
+    width:20px;
+}

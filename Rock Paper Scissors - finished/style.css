@@ -1,0 +1,76 @@
+#panel{
+    width:80%;
+    height:500px;
+    background-color:white;
+    position:relative;
+    left:10%;
+    top:50px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.pics{
+    width:40%;
+    position:relative;
+    top:100px;
+}
+.pics button{
+    width:33.33%;
+    float:left;
+    border:none;
+    background-color:white;
+}
+.pics img{
+    width:105%;
+    height:100%;
+}
+.btn{
+    padding: 15px 30px;
+    border:none;
+    background-color:seagreen;
+    color:white;
+    font-size:1.3rem;
+    border-radius:30px;
+    position:relative;
+    top:350px;
+    margin-right:30px;
+}
+.you{
+    font-family:arial, sans-serif;
+    position:absolute;
+    top:130px;
+    font-size:30px;
+    left:220px;
+}
+.comp{
+    font-family:arial, sans-serif;
+    position:absolute;
+    top:280px;
+    font-size:30px;
+    right:220px;
+}
+#compDiv{
+     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+     width:220px;
+     height:210px;
+     position:absolute;
+     right:180px;
+     top:90px;
+}
+
+
+#indicatorUser{
+    position:absolute;
+    bottom:170px;
+    left:500px;
+}
+#indicatorComputer{
+    position:absolute;
+    bottom:150px;
+    left:500px;
+}
+#result{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size:medium;
+    text-align: center;
+    position:relative;
+    top:150px;
+}

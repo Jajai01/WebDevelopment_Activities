@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Range Slider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Price Range</h1>
+        <h3>Use slider or enter min and max price.</h3>
+        <label>Min</label>
+        <input type="number" class="priceMin">
+        <p style="display:inline-block;">-</p>
+        <label>Max</label>
+        <input type="number">
+
+        <div id="slider">
+            <div id="progress"></div>
+        </div>
+
+        <div class="range-input">
+            <input type="range" class="range-min" min="0" max="10000" value="2500">
+            <input type="range" class="range-max" min="0" max="10000" value="7500">
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

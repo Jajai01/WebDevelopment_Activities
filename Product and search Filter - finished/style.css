@@ -1,0 +1,82 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    border:none;
+    outline:none;
+    font-family: "Poppins",sans-serif;
+}
+.search-area{
+    margin:50px 100px;
+}
+.search-area input{
+    width:40%;
+    height:30px;
+    font-size: 1.2em;
+    border-bottom: 3px solid #110f29;
+    background-color:transparent;
+    padding: 1em 0.3em;
+}
+.search-area input:focus{
+    border-bottom-color: #6759ff;
+}
+.search-area button{
+    padding: 1em 2em;
+    margin-left:20px;
+    background-color: #6759ff;
+    color:white;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.search-area button:hover{
+    background-color: white;
+    color:#6759ff;
+    border:1px solid gray;
+}
+#buttons button{
+    border: 2px solid #6759ff;
+    padding: 1em 2.2em;
+    border-radius:3em;
+    background-color: transparent;
+    color: #6759ff;
+    cursor:pointer;
+}
+#buttons{
+    margin-left:100px;
+}
+.active{
+    background-color:#6759ff;
+    color:black;
+}
+#product_section{
+   display:grid;
+   grid-template-columns: auto auto auto auto;
+    column-gap: 1.5em;
+    padding:2em 0 ;
+}
+.card{
+    max-width:18em;
+    background-color: white;
+    margin-top:1em;
+    padding:1em;
+    border-radius:5px;
+    box-shadow: 1em 2em 2.5em rgba(1,2,68,0.08);
+}
+.image-container{
+    text-align: center;
+}
+img{
+    max-width: 100%;
+    object-fit:contain;
+    height: 15em;
+}
+.container{
+    padding-top:1em;
+    color:#110f29;
+}
+.container h5{
+    font-weight:500;
+}
+.hide{
+    display:none;
+}

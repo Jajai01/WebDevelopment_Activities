@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.container{
+    display:flex;
+    width:80%;
+    height:80vh;
+    color:white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    margin:50px auto 0;
+}
+.colorRollArea{
+    width:60%;
+    height:100%;
+}
+.box{
+    width:150px;
+    height:150px;
+    background-color: blue;
+    display:inline-block;
+    border:8px solid gray;
+    border-radius:5px;
+}
+.boxes{
+    position:relative;
+    top:100px;
+    left:100px;
+}
+#rollBtn{
+    padding:10px 40px;
+    font-size:1.3rem;
+    position:relative;
+    left:240px;
+    bottom:-200px;
+    background-color:maroon;
+    color:white;
+    border:0;
+    border-radius:5px;
+}
+.BetGetter{
+    position:relative;
+    width:40%;
+}
+#choices{
+    position:relative;
+    top:50px;
+}
+.betBtn{
+    padding:10px 50px;
+    border:0;
+    margin-bottom:20px;
+     margin-top:30px;
+     cursor:pointer;
+}
+.pink{
+    background-color:pink;
+}
+.white{
+    background-color:white;
+}
+.blue{
+    background-color:blue;
+}
+.yellow{
+    background-color:yellow;
+}
+.red{
+    background-color:red;
+}
+.green{
+    background-color:green;
+}
+#betValue{
+    position:relative;
+    top:100px;
+    left:100px;
+    font-size: 20px;
+    width:200px;
+    height:40px;
+}
+.BetGetter p {
+    position:relative;
+    font-size: 20px;
+    color:black;
+    top:120px;
+    left:100px;
+}
+#usersMoney{
+    position:relative;
+    color:black;
+    top:230px;
+    left:230px;
+}
+#betOfUser{
+    position:relative;
+    color:black;
+     top:250px;
+    left:230px
+}
+#betBtn{
+    padding:10px 40px;
+    font-size:1.3rem;
+    background-color:maroon;
+    color:white;
+    border:0;
+    border-radius:5px;
+    position:relative;
+    top:150px;
+    left:100px;
+}
